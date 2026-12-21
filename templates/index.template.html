@@ -888,10 +888,11 @@ footer{margin:40px 0 0; padding-top:22px; border-top:1px solid var(--line)}
     if(del){ removeCart(del.getAttribute('data-del')); return; }
     var detailAct = t.closest ? t.closest('[data-detail-act]') : null;
     if(detailAct && currentDetail){
+      var cur = currentDetail;
       var a = detailAct.getAttribute('data-detail-act');
-      if(a === 'add'){ if(inCart(currentDetail.id)) removeCart(currentDetail.id); else addCart(currentDetail); }
-      if(a === 'stock'){ closeSheets(); openStock(currentDetail); }
-      if(a === 'copy'){ copyText(String(currentDetail.id), '품번 ' + currentDetail.id + '를 복사했어요'); }
+      if(a === 'add'){ if(inCart(cur.id)) removeCart(cur.id); else addCart(cur); }
+      if(a === 'stock'){ closeSheets(); openStock(cur); }
+      if(a === 'copy'){ copyText(String(cur.id), '품번 ' + cur.id + '를 복사했어요'); }
       return;
     }
     if(t.closest && t.closest('[data-close]')){ closeSheets(); return; }
