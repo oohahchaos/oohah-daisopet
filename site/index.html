@@ -865,7 +865,7 @@ footer{margin:40px 0 0; padding-top:22px; border-top:1px solid var(--line)}
       return;
     }
     var lifeBtn = t.closest ? t.closest('#lifeChips button') : null;
-    if(lifeBtn){ state.life = lifeBtn.getAttribute('data-life'); render(); return; }
+    if(lifeBtn){ state.top20 = false; state.life = lifeBtn.getAttribute('data-life'); render(); return; }
     var purBtn = t.closest ? t.closest('#purposeChips button') : null;
     if(purBtn){ state.purpose = purBtn.getAttribute('data-purpose'); render(); return; }
 
