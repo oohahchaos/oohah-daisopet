@@ -4636,6 +4636,23 @@
    "rev": 1432,
    "rate": 4.8,
    "cls": "extra"
+  },
+  {
+   "id": "1082607",
+   "name": "대형 하트 무늬 방석",
+   "price": 5000,
+   "cdn": "https://cdn.daisomall.co.kr/file/PD/20261201/bvKS9EngmtLl8l77wiBt1082607_00_00bvKS9EngmtLl8l77wiBt.jpg",
+   "sp": "both",
+   "tags": [
+    "care"
+   ],
+   "label": "1",
+   "life": "",
+   "note": "",
+   "tip": "세탁 가능 여부를 먼저 확인. 털이 날리면 돌돌이로 먼저 털어 주세요.",
+   "rev": 54,
+   "rate": 4.5,
+   "cls": "리빙용품"
   }
  ]
 }
